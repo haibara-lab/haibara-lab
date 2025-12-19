@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi 👋
 
-<!--
-**haibara-lab/haibara-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems learner & open-source enthusiast.
 
-Here are some ideas to get you started:
+I use this account to experiment with code, explore ideas, and maintain small projects.  
+Most repositories here are demos, tests, or works in progress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Focus areas may include:
+- Embedded development
+- Firmware & low-level programming
+- Simple tools and experiments
+
+📍 Japan · Remote
